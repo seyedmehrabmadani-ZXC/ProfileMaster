@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ProfileMaster</string>
+    <string name="first_name">نام</string>
+    <string name="last_name">نام خانوادگی</string>
+    <string name="age">سن</string>
+    <string name="email">ایمیل</string>
+    <string name="submit_btn">ثبت و نمایش پروفایل</string>
+    <string name="back">بازگشت</string>
+</resources>
